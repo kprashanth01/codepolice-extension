@@ -1,0 +1,13 @@
+.vscodeignore
+out/test/
+.vscode-test/
+src/
+tsconfig.json
+*.map
+node_modules/
+server/node_modules/
+server/dist/
+faiss-service/__pycache__/
+.env
+.env.*
+*.log
